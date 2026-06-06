@@ -10,14 +10,24 @@ app by hand; **you prompt Claude Code to write it**, and you guide, read, and ch
 
 ---
 
-## 1. Open your Codespace
+## 1. Make your own copy, then open a Codespace
 
-1. Click the green **`< > Code`** button at the top of the GitHub repo page.
-2. Choose the **Codespaces** tab → **Create codespace on main**.
-3. Wait ~1–2 minutes for it to build. When the editor opens, the Python environment,
+This repo is a **template**, so first create your own copy of it:
+
+1. On this repo page, click the green **`Use this template`** button (top right) →
+   **Create a new repository**.
+2. Give it a name (e.g. `asl-cbf-lab`), choose **Public** or **Private**, and click
+   **Create repository**. You now have your own copy under your GitHub account.
+
+Then launch a Codespace **on your new repo**:
+
+3. On *your* repo, click the green **`< > Code`** button → **Codespaces** tab →
+   **Create codespace on main**.
+4. Wait ~1–2 minutes for it to build. When the editor opens, the Python environment,
    Claude Code, and the datasets are all ready.
 
 You're now in **VS Code running in the browser**, connected to a Linux container in the cloud.
+Working on your own copy means your changes are saved and you can commit them to *your* repo.
 
 ## 2. Sign in to Claude Code
 
