@@ -1,10 +1,6 @@
 {
   "name": "asl-cbf-lab",
   "image": "mcr.microsoft.com/devcontainers/python:3.11",
-  "features": {
-    "ghcr.io/devcontainers/features/node:1": {},
-    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
-  },
   "customizations": {
     "vscode": {
       "extensions": [
@@ -19,6 +15,9 @@
       }
     }
   },
+  "remoteEnv": {
+    "PATH": "${containerEnv:PATH}:/home/vscode/.local/bin"
+  },
   "forwardPorts": [8501],
   "portsAttributes": {
     "8501": {
@@ -26,5 +25,5 @@
       "onAutoForward": "openPreview"
     }
   },
-  "postCreateCommand": "pip install -r requirements.txt"
+  "postCreateCommand": "pip install -r requirements.txt && curl -fsSL https://claude.ai/install.sh | bash"
 }
