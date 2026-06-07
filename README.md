@@ -41,10 +41,11 @@ Follow the prompt to **sign in with your Claude account** in the browser. If the
 sign-in finishes but the terminal doesn't continue, copy the code shown in the browser and
 paste it at the `Paste code here` prompt.
 
-> **Two ways to use Claude Code, your choice:**
+> **Your AI assistant here is Claude Code, not GitHub Copilot.** Copilot is turned off in
+> this Codespace so there's no mix-up. Two ways to use Claude, your choice:
 > - **CLI** (recommended for this course): type `claude` in the terminal.
-> - **GUI panel**: the Claude Code VS Code extension is pre-installed — click its icon in the
->   left sidebar. Same agent, same files, side-by-side diffs.
+> - **GUI panel**: click the **Claude icon in the left sidebar** (Activity Bar) — the Claude
+>   Code extension is pre-installed. Same agent, same files, side-by-side diffs.
 >
 > (The standalone Claude *desktop app* runs on your own laptop and can't drive a Codespace,
 > so use one of the two above.)
